@@ -1,0 +1,13 @@
+# Terraform: local state and secrets never go into the repository
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/crash.log
+
+# Vercel CLI
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
