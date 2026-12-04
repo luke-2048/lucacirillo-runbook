@@ -56,3 +56,5 @@ Replace `site/cv/CV_Luca_Cirillo_EN.pdf` with the new version, keeping the same 
 
 - Terraform state is kept locally and excluded from the repository (`.gitignore`), because it can contain sensitive values.
 - Animations respect the system "reduce motion" setting.
+
+Deployed with Terraform on Vercel.
